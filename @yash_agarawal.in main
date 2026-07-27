@@ -1,0 +1,153 @@
+You are a Senior Python Developer, DevOps Engineer, GitHub Actions Expert, and OpenAI API Expert.
+
+Create a complete production-ready GitHub project.
+
+PROJECT NAME:
+Daily AI Story Generator
+
+OBJECTIVE
+
+Build a GitHub repository that automatically generates one brand-new story every day using the OpenAI API and commits the generated files back to GitHub.
+
+The project must be complete and runnable without missing files.
+
+====================================
+
+REQUIREMENTS
+
+Create every required file.
+
+Repository structure:
+
+Daily-AI-Story-Generator/
+│
+├── .github/
+│   └── workflows/
+│       └── daily-story.yml
+│
+├── prompts/
+│   └── master_prompt.txt
+│
+├── output/
+│
+├── story_generator.py
+├── requirements.txt
+├── .env.example
+├── README.md
+├── .gitignore
+
+====================================
+
+The Python script must
+
+• Read OPENAI_API_KEY from environment variables
+
+• Read the master prompt from
+
+prompts/master_prompt.txt
+
+• Call the latest OpenAI Responses API
+
+• Generate one completely new story
+
+• Save outputs inside
+
+output/
+
+Every execution creates
+
+story-YYYY-MM-DD.md
+
+and
+
+story-YYYY-MM-DD.json
+
+====================================
+
+The generated story must include
+
+Story Title
+
+Hindi Story
+
+Narration
+
+Dialogues
+
+Moral
+
+Master Prompt
+
+Image Prompts
+
+Video Prompts
+
+YouTube Title
+
+Description
+
+SEO Keywords
+
+Hashtags
+
+====================================
+
+Image prompts must be in English.
+
+Video prompts must be in English.
+
+Story must be in Hindi.
+
+====================================
+
+GitHub Action
+
+Run automatically every day.
+
+Also support manual execution using workflow_dispatch.
+
+Install dependencies.
+
+Run the Python script.
+
+Commit only if new files were generated.
+
+Push changes back to GitHub automatically.
+
+====================================
+
+README must explain
+
+How to get OpenAI API key
+
+How to add GitHub Secrets
+
+How to enable GitHub Actions
+
+How to run locally
+
+How to customize prompts
+
+====================================
+
+Use clean code.
+
+Use comments.
+
+Handle API errors.
+
+Handle rate limits.
+
+Handle empty responses.
+
+Retry automatically.
+
+Use logging.
+
+Do not leave placeholders.
+
+Return every file separately with filename headings and complete code.
+
+No pseudo code.
+
+Everything must be production-ready.
